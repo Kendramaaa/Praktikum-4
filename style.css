@@ -1,0 +1,164 @@
+       @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+       * {
+           margin: 0;
+           padding: 0;
+           box-sizing: border-box;
+           font-family: 'Poppins', sans-serif;
+       }
+
+       body {
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           min-height: 100vh;
+           background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+               url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1932&auto=format&fit=crop');
+           background-size: cover;
+           background-position: center;
+           background-attachment: fixed;
+       }
+
+       .navbar {
+           width: 100%;
+           padding: 10px 40px;
+           background: rgba(0, 0, 0, 0.4);
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           position: fixed;
+           top: 0;
+           left: 0;
+           backdrop-filter: blur(6px);
+           z-index: 1000;
+       }
+
+       nav h2.logo a {
+           text-decoration: none;
+           color: greenyellow;
+           display: flex;
+           align-items: center;
+           gap: 10px;
+       }
+
+       nav ul {
+           list-style: none;
+           display: flex;
+       }
+
+       nav ul li {
+           margin-left: 2rem;
+       }
+
+       nav ul li a {
+           font-weight: bold;
+           color: white;
+           text-decoration: none;
+           font-size: 16px;
+           transition: 0.3s;
+           padding: 8px 15px;
+           border-radius: 5px;
+       }
+
+       nav ul li a:hover,
+       nav ul li a.active {
+           background-color: green;
+       }
+
+       .wrapper {
+           width: 90%;
+           max-width: 420px;
+           background: rgba(255, 255, 255, 0.1);
+           border: 1px solid rgba(255, 255, 255, 0.2);
+           backdrop-filter: blur(15px);
+           color: #fff;
+           border-radius: 15px;
+           padding: 30px 40px;
+           box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+           margin-top: 80px;
+       }
+
+       .wrapper h1 {
+           font-size: 32px;
+           text-align: center;
+           color: greenyellow;
+           margin-bottom: 20px;
+       }
+
+       .msg-box {
+           padding: 10px;
+           border-radius: 10px;
+           text-align: center;
+           margin-bottom: 15px;
+           font-size: 14px;
+       }
+
+       .success-msg {
+           background: rgba(173, 255, 47, 0.2);
+           border: 1px solid greenyellow;
+       }
+
+       .error-msg {
+           background: rgba(255, 0, 0, 0.2);
+           border: 1px solid red;
+       }
+
+       .input-box {
+           position: relative;
+           width: 100%;
+           height: 50px;
+           margin: 20px 0;
+       }
+
+       .input-box input {
+           width: 100%;
+           height: 100%;
+           background: transparent;
+           border: 2px solid rgba(255, 255, 255, 0.2);
+           border-radius: 40px;
+           font-size: 16px;
+           color: #fff;
+           padding: 0 45px 0 20px;
+           outline: none;
+       }
+
+       .input-box input::placeholder {
+           color: #fff;
+       }
+
+       .input-box i {
+           position: absolute;
+           right: 20px;
+           top: 50%;
+           transform: translateY(-50%);
+           font-size: 20px;
+       }
+
+       .btn {
+           width: 100%;
+           height: 45px;
+           background: #fff;
+           border: none;
+           border-radius: 40px;
+           cursor: pointer;
+           font-size: 16px;
+           color: #333;
+           font-weight: 700;
+           transition: 0.3s;
+       }
+
+       .btn:hover {
+           background: greenyellow;
+           transform: scale(1.02);
+       }
+
+       .register-link {
+           text-align: center;
+           margin-top: 20px;
+       }
+
+       .register-link a {
+           color: greenyellow;
+           text-decoration: none;
+           font-weight: 600;
+       }
